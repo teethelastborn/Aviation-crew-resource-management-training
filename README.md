@@ -1,128 +1,127 @@
-# Aviation Crew Resource Management Training
+# Aviation Crew Resource Management Training Platform
+
+A blockchain-based flight safety platform conducting CRM courses, evaluating teamwork skills, and improving cockpit communication through transparent and verifiable training records.
 
 ## Overview
 
-The Aviation Crew Resource Management (CRM) Training platform is a blockchain-based flight safety system designed to conduct CRM courses, evaluate teamwork skills, improve cockpit communication, coordinate simulations, and enhance overall flight safety culture. This decentralized platform ensures transparent documentation of training activities, competency assessments, and continuous improvement in aviation safety practices.
+This platform provides a decentralized solution for managing Crew Resource Management (CRM) training in aviation. It enables training organizations to conduct courses, track completion, evaluate teamwork competencies, and maintain immutable records of flight crew qualifications.
 
-## System Description
+## Core Features
 
-This platform provides aviation organizations with a comprehensive solution for managing crew resource management training programs. It tracks training completion, evaluates teamwork and communication skills, coordinates simulator sessions, and maintains permanent records of safety culture initiatives. By leveraging blockchain technology, the system creates immutable training records while ensuring regulatory compliance and supporting continuous safety improvement.
+### Training Management
+- Create and manage CRM training courses
+- Register flight crew participants
+- Track course enrollment and completion status
+- Issue verified training certificates
 
-## Key Features
-
-### CRM Training Management
-- **Course Administration**: Schedule and track CRM training sessions
-- **Attendance Tracking**: Document crew member participation
-- **Training History**: Maintain complete training records
-- **Curriculum Management**: Track various CRM topics and modules
-
-### Teamwork Evaluation
-- **Skills Assessment**: Evaluate crew coordination and collaboration
-- **Performance Metrics**: Measure teamwork effectiveness
-- **Peer Reviews**: Support multi-evaluator assessments
-- **Competency Tracking**: Monitor skill development over time
-
-### Communication Improvement
-- **Communication Skills**: Assess cockpit communication effectiveness
-- **Assertiveness Training**: Evaluate appropriate challenge and response
-- **Briefing Quality**: Monitor pre-flight and operational briefings
-- **Language Proficiency**: Track aviation English competency
-
-### Simulation Coordination
-- **Simulator Sessions**: Schedule and document simulator training
-- **Scenario Management**: Track various emergency and normal scenarios
-- **Performance Recording**: Document simulator session outcomes
-- **Debrief Documentation**: Capture learning points and improvements
+### Competency Evaluation
+- Assess teamwork and communication skills
+- Record performance metrics
+- Evaluate decision-making capabilities
+- Track recurrent training requirements
 
 ### Safety Culture Enhancement
-- **Culture Metrics**: Track safety culture indicators
-- **Reporting Behavior**: Monitor safety reporting participation
-- **Just Culture**: Document non-punitive learning environment
-- **Continuous Improvement**: Track safety initiatives and outcomes
+- Document safety observations
+- Track improvement initiatives
+- Monitor training effectiveness
+- Support continuous improvement programs
 
-## Smart Contract: crm-trainer
+### Simulation Coordination
+- Schedule and manage training simulations
+- Record scenario participation
+- Track crew performance in simulated emergencies
+- Coordinate multi-crew exercises
 
-The `crm-trainer` contract manages:
-- Training session scheduling and documentation
-- Competency evaluation and tracking
-- Communication assessment records
-- Simulator session coordination
-- Safety culture metrics and improvement
+## Smart Contract Architecture
 
-## Technical Architecture
+The platform consists of the following contract:
 
-### Data Structures
-- **Training Records**: Course completion and attendance tracking
-- **Evaluations**: Competency and skill assessments
-- **Simulator Sessions**: Scenario-based training documentation
-- **Safety Metrics**: Culture indicators and improvement tracking
-
-### Security Features
-- **Role-Based Access**: Separate permissions for trainers, evaluators, and administrators
-- **Immutable Records**: Permanent blockchain storage of training history
-- **Audit Trail**: Complete documentation of all training activities
-- **Regulatory Compliance**: Support for aviation authority requirements
-
-## Use Cases
-
-1. **Airlines**: Conduct mandatory CRM training for flight crews
-2. **Flight Training Organizations**: Manage comprehensive CRM curricula
-3. **Corporate Aviation**: Track crew training and competency
-4. **Aviation Regulators**: Monitor industry training compliance
-5. **Safety Departments**: Measure and improve safety culture
+- **crm-trainer**: Core contract managing training courses, participant enrollment, competency assessments, and certification issuance
 
 ## Benefits
 
-- **Regulatory Compliance**: Meet FAA, EASA, and ICAO CRM requirements
-- **Safety Improvement**: Data-driven approach to enhancing flight safety
-- **Competency Tracking**: Objective measurement of crew skills
-- **Permanent Records**: Immutable training history for each crew member
-- **Cultural Change**: Support development of positive safety culture
-- **Quality Assurance**: Transparent evaluation and improvement processes
+- **Transparency**: Immutable training records accessible to all stakeholders
+- **Verification**: Cryptographically verifiable certificates and qualifications
+- **Compliance**: Automated tracking of regulatory training requirements
+- **Safety**: Enhanced cockpit communication through structured training
+- **Efficiency**: Streamlined course management and certificate issuance
+
+## Use Cases
+
+1. **Airlines**: Track pilot and cabin crew CRM training compliance
+2. **Training Organizations**: Manage course delivery and certification
+3. **Regulators**: Verify training completion and competency standards
+4. **Flight Crews**: Access personal training records and certificates
+5. **Safety Departments**: Monitor training effectiveness and safety culture
+
+## Technology Stack
+
+- **Blockchain**: Stacks blockchain for immutable record keeping
+- **Smart Contracts**: Clarity language for secure, decidable contract execution
+- **Development**: Clarinet for local development and testing
 
 ## Getting Started
 
 ### Prerequisites
-- Clarinet CLI installed
-- Stacks blockchain wallet
-- Basic understanding of Clarity smart contracts
+
+- Clarinet installed
+- Stacks wallet for contract deployment
+- Node.js for running tests
 
 ### Installation
 
 ```bash
 # Clone the repository
-git clone https://github.com/teethelastborn/Aviation-crew-resource-management-training.git
+git clone <repository-url>
 
 # Navigate to project directory
 cd Aviation-crew-resource-management-training
 
-# Install dependencies
-npm install
-
 # Run contract checks
 clarinet check
+
+# Run tests
+clarinet test
 ```
 
 ### Development
 
 ```bash
-# Run tests
-clarinet test
-
-# Start local console
+# Open Clarinet console
 clarinet console
 
-# Deploy to testnet
-clarinet deploy --testnet
+# Deploy contracts locally
+clarinet integrate
 ```
 
-## Contract Structure
+## Contract Interactions
 
-The system is built using Clarity smart contracts on the Stacks blockchain, ensuring:
-- Decentralized training record management
-- Transparent competency evaluation
-- Immutable safety culture tracking
-- Secure crew qualification data
+### Creating a Training Course
+Authorized trainers can create CRM courses with specified parameters including duration, competencies covered, and certification requirements.
+
+### Enrolling Participants
+Flight crew members can be enrolled in courses, with enrollment records stored on-chain for verification.
+
+### Recording Assessments
+Instructors evaluate and record competency assessments, creating permanent records of training outcomes.
+
+### Issuing Certificates
+Upon successful completion, verifiable certificates are issued on-chain, providing proof of qualification.
+
+## Security Considerations
+
+- Role-based access control for course creation and assessment
+- Validation of training prerequisites
+- Prevention of certificate forgery
+- Audit trail for all training activities
+
+## Compliance
+
+The platform supports compliance with:
+- ICAO CRM training standards
+- FAA crew training requirements
+- EASA operational training regulations
+- Individual airline CRM programs
 
 ## Contributing
 
@@ -130,12 +129,8 @@ Contributions are welcome! Please ensure all contracts pass `clarinet check` bef
 
 ## License
 
-This project is open source and available for use by aviation organizations.
+This project is licensed under the MIT License.
 
 ## Support
 
-For questions about implementation or customization for your aviation organization's CRM training program, please open an issue in the repository.
-
----
-
-**Enhancing flight safety through effective crew resource management training.**
+For questions or issues, please open a GitHub issue or contact the development team.
